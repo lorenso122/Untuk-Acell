@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Surat Cinta Buat Kamu ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 35px 45px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      max-width: 420px;
+      animation: fadeIn 1s ease;
+    }
+    h1 {
+      color: #ff4d6d;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 16px;
+      color: #444;
+      min-height: 80px;
+      line-height: 1.6;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 25px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+    button:hover {
+      background: #ff3355;
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hai Kamu ❤️</h1>
+    <p id="letter"></p>
+    <button onclick="nextText()">Lanjut</button>
+  </div>  <script>
+    const texts = [
+      "Aku nggak tahu kamu bakal baca ini kapan…",
+      "Tapi setiap kali kamu buka halaman ini, aku harap kamu senyum 😊",
+      "Aku mau kamu tahu satu hal penting…",
+      "Aku bersyukur banget bisa kenal kamu, sedeket ini sama kamu.",
+      "Hari-hari aku jadi lebih hangat karena ada kamu 💕",
+      "Dan kalau suatu hari kamu capek…",
+      "Aku harap kamu ingat: ada aku yang selalu sayang sama kamu 🤍",
+      "Terima kasih ya, sudah jadi diri kamu.",
+      "Aku sayang kamu. Selalu. ❤️"
+    ];
+
+    let index = 0;
+    const letter = document.getElementById('letter');
+    letter.innerHTML = texts[index];
+
+    function nextText() {
+      index++;
+      if (index < texts.length) {
+        letter.innerHTML = texts[index];
+      } else {
+        letter.innerHTML = "Itu aja surat kecil dari aku 💌";
+      }
+    }
+  </script></body>
+</html>
